@@ -2,8 +2,8 @@
 
 > 一个依据柴尔德"城市革命"十条标准构建的虚构文明：星际废土上，一个只会解读、不会创造的哲人王文明。
 
-**在线访问**：<https://zrx-11.github.io/show/>
-**仓库地址**：<https://github.com/zrx-11/show>
+**在线访问**：<https://zrx-11.github.io/guanfu-civilization/>
+**仓库地址**：<https://github.com/zrx-11/guanfu-civilization>
 
 ---
 
